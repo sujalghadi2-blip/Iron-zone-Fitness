@@ -1,0 +1,424 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+nav {
+    min-height: 100vh;
+    background:
+        linear-gradient(90deg, #080808 15%, rgba(8,8,8,0.75) 50%, rgba(8,8,8,0.2)),
+        url("gym2.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* TOP NAV */
+
+.topNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    width: 85px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.topNav h3 {
+    color: orangered;
+    font-size: 25px;
+    margin-right: auto;
+    margin-left: 15px;
+}
+
+/* NAV LINKS */
+
+.navLi {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navLi li {
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navLi li:hover {
+    color: orangered;
+}
+
+/* JOIN BUTTON */
+
+.btn button {
+    background: orangered;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 35px;
+}
+
+.btn button:hover {
+    background: white;
+    color: orangered;
+}
+
+/* HERO HEADING */
+
+.navMiddle {
+    margin-top: 150px;
+    margin-left: 8%;
+    max-width: 650px;
+}
+
+.navMiddle h1 {
+    font-size: clamp(45px, 6vw, 85px);
+    font-weight: 900;
+    line-height: 1.1;
+    font-style: italic;
+    border-left: 7px solid orangered;
+    padding-left: 20px;
+}
+
+.navMiddle p {
+    color: #cccccc;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 25px;
+    max-width: 550px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .topNav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .topNav h3 {
+        font-size: 19px;
+    }
+
+    .navLi {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .btn button {
+        margin-left: 0;
+    }
+
+    .navMiddle {
+        margin: 100px 6% 0;
+    }
+
+    .navMiddle h1 {
+        font-size: 45px;
+    }
+
+    .navMiddle p {
+        font-size: 15px;
+    }
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .topNav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .topNav h3 {
+        font-size: 16px;
+    }
+
+    .navLi {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+        padding: 0;
+        margin-top: 20px;
+    }
+
+    .navLi li {
+        font-size: 12px;
+        list-style: none;
+    }
+
+    .btn {
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    .btn button {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+
+    .navMiddle {
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .navMiddle h1 {
+        font-size: 35px;
+        line-height: 1.2;
+    }
+
+    .navMiddle p {
+        font-size: 14px;
+        line-height: 1.6;
+        padding: 0 10px;
+    }
+}
+
+/* TABLET RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .heading {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        padding: 20px 10px;
+        gap: 5px;
+    }
+
+    .heading h1 {
+        font-size: 32px;
+    }
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .temp1,
+    .temp2,
+    .temp3 {
+        width: 100%;
+        max-width: 450px;
+        padding: 25px;
+    }
+
+    .top h2 {
+        font-size: 30px;
+    }
+
+    .top h4 {
+        font-size: 15px;
+    }
+
+    .middle .formbtn {
+        width: 100%;
+    }
+
+    .middle ul {
+        padding-left: 20px;
+    }
+
+    .middle li {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    .heading {
+        gap: 4px;
+        padding: 25px 5px;
+    }
+
+    .heading h1 {
+        font-size: 23px;
+    }
+
+    .main {
+        padding: 12px;
+        gap: 20px;
+    }
+
+    .temp1,
+    .temp2,
+    .temp3 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .temp1 h2,
+    .temp2 h2,
+    .temp3 h2 {
+        font-size: 23px;
+    }
+
+    .top h2 {
+        font-size: 26px;
+    }
+
+    .top h4 {
+        font-size: 13px;
+    }
+
+    .temp1 p,
+    .temp2 p,
+    .temp3 p {
+        font-size: 14px;
+    }
+
+    .middle .formbtn {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    .middle li {
+        font-size: 14px;
+    }
+}
+
+/* JOIN PAGE */
+
+.heading {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 40px 0;
+}
+
+.heading h1 {
+    font-size: 40px;
+    color: white;
+}
+
+.heading .color {
+    color: orangered;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: nowrap;
+    padding: 30px;
+}
+
+.temp1, .temp2, .temp3 {
+    background-color: #181818;
+    color: white;
+    padding: 25px;
+    width: 30%;
+    box-sizing: border-box;
+    border-radius: 12px;
+    border: 1px solid #444;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.top h2 {
+    color: orangered;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.top h4 {
+    color: gray;
+}
+
+.middle {
+    margin-top: 25px;
+}
+
+.formbtn {
+    background-color: orangered;
+    color: white;
+    padding: 12px 25px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+.middle ul {
+    list-style: none;
+    padding: 0;
+}
+
+.middle li {
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
+}
+
+/* DUMBBELL ICON BEFORE EVERY LI */
+
+.middle li::before {
+    font-family: "Font Awesome 6 Free";
+    content: "\f44b";
+    font-weight: 900;
+    color: orangered;
+    margin-right: 12px;
+}
+
+.temp1:hover, .temp2:hover, .temp3:hover {
+    border-color: orangered;
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.temp1 h2, .temp2 h2, .temp3 h2 {
+    margin-bottom: 8px;
+}
+
+.temp1 p, .temp2 p, .temp3 p {
+    color: rgb(9, 128, 225);
+}

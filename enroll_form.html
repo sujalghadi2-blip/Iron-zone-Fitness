@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON ZONE | Registration</title>
+
+    <link rel="stylesheet" href="enroll.css">
+</head>
+
+<body>
+
+    <div class="tophead">
+        <h1>IRON ZONE</h1>
+        <h3>MEMBERSHIP REGISTRATION</h3>
+        <h5>Start your fitness journey today</h5>
+    </div>
+
+    <form>
+
+        <div class="header">
+            <h3>Personal Information</h3>
+
+            <div class="info">
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <input type="tel" placeholder="Mobile Number" required>
+            </div>
+
+            <div class="small info">
+
+                <label for="date">Date</label>
+                <input type="date" id="date" name="Date of Birth" required>
+
+                <label for="gender">Gender</label>
+
+                <select id="gender" name="Gender" required>
+                    <option value="">Select Gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                </select>
+
+            </div>
+        </div>
+
+        <div class="main">
+
+            <h3>Membership Details</h3>
+
+            <div class="info">
+
+                <select class="membership" required>
+                    <option value="">Select Membership</option>
+                    <option value="Core Access">Core Access</option>
+                    <option value="Standard">Standard</option>
+                    <option value="Elite Performance">Elite Performance</option>
+                </select>
+                <input type="text" class="plan-price" placeholder="Membership Price" readonly>
+
+            </div>
+
+            <div class="footer">
+
+                <label for="conditions">
+                    I agree to the Terms & Conditions
+                </label>
+
+                <input type="checkbox" id="conditions" required>
+
+                <div class="container"></div>
+
+                <button class="submit" type="submit">
+                    SUBMIT REGISTRATION
+                </button>
+
+            </div>
+
+        </div>
+
+    </form>
+
+    <script src="enroll.js"></script>
+
+</body>
+</html>

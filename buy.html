@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Form</title>
+    <link rel="stylesheet" href="buy.css">
+</head>
+<body>
+
+    <div class="form-container">
+
+        <form id="joinForm">
+
+            <input id="productname" type="text" placeholder="Product Name" readonly required>
+            
+            <input id="productprice" type="text" placeholder="Product price" readonly required>
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input class="quantity" type="number" placeholder="Quantity" required>
+            
+            <input id="totalprice" type="text" placeholder="Total Price" readonly>
+
+            <input type="tel" placeholder="Mobile Number" required>
+
+
+
+            <select  id="pay" required>
+                <option value="Payment" id="pay" >Payment Options</option>
+                <option value="cod">Cash On Delivery</option>
+                <option value="online">Online</option>
+                <option value="advance">50% Online 50% Cash</option>
+            </select>
+            <div id="img-container"></div>
+
+            <textarea placeholder="Your Address" required></textarea>
+
+            <button class="submit" type="submit">Place Order</button>
+
+        </form>
+    </div>
+
+    <script src="buy.js"></script>
+</body>
+</html>

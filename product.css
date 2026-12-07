@@ -1,0 +1,235 @@
+
+/* UNIVERSAL RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 25px;
+}
+
+/* MAIN HEADING */
+
+h1 {
+    text-align: center;
+    color:yellowgreen;
+    font-size: 38px;
+    margin-bottom: 45px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(255, 69, 0, 0.4);
+}
+
+/* PRODUCT SECTIONS */
+
+.protein,
+.nutrition,
+.supplement {
+    max-width: 1200px;
+    margin: 0 auto 55px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* CATEGORY TITLES */
+
+.protein::before,
+.nutrition::before,
+.supplement::before {
+    grid-column: 1 / -1;
+    color: orangered;
+    font-size: 27px;
+    font-weight: bold;
+    padding: 12px 15px;
+    background: #191919;
+    border-left: 5px solid orangered;
+    border-radius: 5px;
+}
+
+.protein::before {
+    content: "Protein & Nutrition";
+}
+
+.nutrition::before {
+    content: "Healthy Nutrition";
+}
+
+.supplement::before {
+    content: "Sports Supplements";
+}
+
+/* PRODUCT CARDS */
+/* Both spellings supported */
+
+.protien-card,
+.protein-card,
+.nutrition-card,
+.supplement-card {
+    background: #191919;
+    border: 1px solid #383838;
+    border-radius: 13px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 18px;
+    transition: 0.3s ease;
+}
+
+/* CARD HOVER */
+
+.protien-card:hover,
+.protein-card:hover,
+.nutrition-card:hover,
+.supplement-card:hover {
+    transform: translateY(-7px);
+    border-color: orangered;
+    box-shadow: 0 5px 20px rgba(255, 69, 0, 0.25);
+}
+
+/* PRODUCT IMAGES */
+
+.protien-card img,
+.protein-card img,
+.nutrition-card img,
+.supplement-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: contain;
+    padding: 12px;
+    background: #222;
+    transition: 0.4s ease;
+}
+
+.protien-card:hover img,
+.protein-card:hover img,
+.nutrition-card:hover img,
+.supplement-card:hover img {
+    transform: scale(1.06);
+}
+
+/* PRODUCT NAME */
+
+.protien-card h2,
+.protein-card h2,
+.nutrition-card h2,
+.supplement-card h2 {
+    color: white;
+    font-size: 18px;
+    margin: 17px 8px;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* SHOP NOW BUTTON */
+
+.shopNow {
+    background: orangered;
+    color:black;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.shopNow:hover {
+    background: #ff5a1f;
+    box-shadow: 0 0 15px rgba(255, 69, 0, 0.5);
+    transform: scale(1.05);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 18px;
+    }
+
+    .protein,
+    .nutrition,
+    .supplement {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 550px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 27px;
+        margin-bottom: 30px;
+    }
+
+    .protein,
+    .nutrition,
+    .supplement {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+
+    .protein::before,
+    .nutrition::before,
+    .supplement::before {
+        font-size: 21px;
+    }
+
+    .protien-card img,
+    .protein-card img,
+    .nutrition-card img,
+    .supplement-card img {
+        height: 145px;
+        padding: 7px;
+    }
+
+    .protien-card h2,
+    .protein-card h2,
+    .nutrition-card h2,
+    .supplement-card h2 {
+        font-size: 15px;
+        margin: 12px 5px;
+    }
+
+    .shopNow {
+        padding: 9px 15px;
+        font-size: 12px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 350px) {
+
+    .protein,
+    .nutrition,
+    .supplement {
+        grid-template-columns: 1fr;
+    }
+
+    .protien-card img,
+    .protein-card img,
+    .nutrition-card img,
+    .supplement-card img {
+        height: 200px;
+    }
+}

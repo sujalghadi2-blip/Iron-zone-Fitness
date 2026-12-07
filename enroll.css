@@ -1,0 +1,193 @@
+
+/* BASIC RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* FORM CONTAINER */
+
+form {
+    width: 100%;
+    max-width: 550px;
+    background: #1c1c1c;
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    box-shadow: 0 0 25px rgba(255, 69, 0, 0.15);
+}
+
+.tophead {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tophead h1 {
+    color: orangered;
+    font-size: 35px;
+}
+
+.tophead h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.tophead p {
+    color: #aaa;
+}
+
+/* HEADING */
+
+h1 {
+    text-align: center;
+    color: orangered;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+/* LABEL */
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* INPUT, SELECT, TEXTAREA */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* FOCUS EFFECT */
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: orangered;
+    box-shadow: 0 0 8px rgba(255, 69, 0, 0.3);
+}
+
+/* PLACEHOLDER */
+
+input::placeholder,
+textarea::placeholder {
+    color: #999;
+}
+
+/* DATE INPUT */
+
+input[type="date"] {
+    color-scheme: dark;
+}
+
+/* CHECKBOX */
+
+input[type="checkbox"] {
+    width: auto;
+    accent-color: orangered;
+    margin-right: 8px;
+}
+
+/* SUBMIT BUTTON */
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: orangered;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff6500;
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+        align-items: center;
+    }
+
+    form {
+        padding: 22px 17px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    button {
+        padding: 13px;
+    }
+}
+
+
+/* QR code */
+
+#img-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.qr-img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 2px solid white;
+    padding: 5px;
+    background: white;
+    margin-left: 130px;
+}
