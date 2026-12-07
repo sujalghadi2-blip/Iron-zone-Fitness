@@ -11,7 +11,7 @@ quantity.addEventListener("input",()=>{
 let submit=document.querySelector("#joinForm")
 submit.addEventListener("submit",(e)=>{
     e.preventDefault()
-    alert("form is Submitted")
+    alert("Order Placed")
 })
 
 let params=new URLSearchParams(window.location.search);
